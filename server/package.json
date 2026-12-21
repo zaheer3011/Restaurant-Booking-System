@@ -7,9 +7,10 @@
   "type": "commonjs",
   "main": "server.ts",
   "scripts": {
-    "dev": "ts-node server.ts",
-    "start": "ts-node server.ts",
-    "server": "nodemon --exec ts-node server.ts"
+    "build": "tsc",
+    "dev": "ts-node server/server.ts",
+    "start": "node dist/server.js",
+    "server": "nodemon --exec ts-node server/server.ts"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
